@@ -2,6 +2,11 @@ How to contribute a new network:
 
 - (Fork the repo, clone your fork)
 - Add the four svgs:
+    - if possible, use a heavily optimized svg
+        - [web.svg.min](https://github.com/larsenwork/web.svg.min) is a great source for optimized svgs
+        - you could also check [simple-icons](https://github.com/danleech/simple-icons)
+        - use [svgomg](https://jakearchibald.github.io/svgomg/) to make sure things are minified
+        - remove any markup that will be taken care of in css (see [#51](https://github.com/mxstbr/sharingbuttons.io/issues/51))
     - img/
         - icons/
             - line/
